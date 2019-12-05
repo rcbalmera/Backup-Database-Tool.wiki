@@ -24,7 +24,7 @@ Setup **WINRAR PATH** should be like this `C:\Program Files\WinRAR\Rar.exe`
 1. Encode the right name of the server computer where the MySQL is running and installed. Example `localhost`
 2. Encode the port. Example `3306`
 3. Encode the right user id. Example `root`
-4. Encode the right password. `It may defer based on your IT personnel`
+4. Encode the right password. `It may differ based on your IT personnel`
 
 If all the configuration completes, you are now good to go.
 
